@@ -209,6 +209,7 @@
                                         <exclude>distro/configs/**/ocl/**/openmrs_DeathCause*</exclude>
                                         <exclude>distro/configs/**/queues/*</exclude>
                                         <exclude>distro/configs/**/relationshiptypes-core_demo.csv</exclude>
+                                        <exclude>distro/configs/**/ocl/01_referenceapplication-demo/openmrs_Billing_202410302350_autoexpand*</exclude>
                                         <exclude>distro/configs/openmrs/initializer_config/ocl/**/openmrs_SOAP_vSOAP_Note_autoexpand-SOAP*</exclude>
 
                                         <exclude>distro/configs/**/addresshierarchy/01_referenceapplication-demo/*</exclude>
@@ -218,7 +219,6 @@
                                         <exclude>distro/configs/**/globalproperties/01_referenceapplication-demo/*</exclude>
                                         <exclude>distro/configs/**/globalproperties/02_ozone-distro/disable-demo-patients.xml</exclude>
                                         <exclude>distro/configs/**/globalproperties/02_ozone-distro/fhir2-paging-props.xml</exclude>
-                                        <exclude>distro/configs/**/ocl/01_referenceapplication-demo/openmrs_Billing_202410302350_autoexpand*</exclude>
                                         <exclude>distro/configs/**/ocl/**/openmrs_SOAP_vSOAP_Note_autoexpand-SOAP*</exclude>
                                         <exclude>distro/configs/**/queues/**</exclude>
 
@@ -227,6 +227,11 @@
                                         <exclude>distro/configs/odoo/initializer_config/**</exclude>
                                         <!-- Temporary: exclude non-functioning Odoo add-on -->
                                         <exclude>distro/binaries/odoo/addons/sale_order_price_recalculation/</exclude>
+
+                                        <exclude>binaries/openmrs/modules/billing-*.omod"</exclude>
+                                        <exclude>configs/openmrs/initializer_config/billableservices/**</exclude>
+                                        <exclude>configs/openmrs/initializer_config/cashpoints/**</exclude>
+                                        <exclude>configs/openmrs/initializer_config/paymentmodes/**</exclude>
                                     </excludes>
                                 </resource>
                             </resources>
@@ -498,7 +503,7 @@
                 </executions>
             </plugin>
             <plugin>
-            <artifactId>maven-antrun-plugin</artifactId>
+                <artifactId>maven-antrun-plugin</artifactId>
                 <executions>
                     <execution>
                         <id>Delete EIP Odoo OpenMRS folder</id>
