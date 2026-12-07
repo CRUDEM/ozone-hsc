@@ -343,6 +343,9 @@
       "privileges": ["Manage Appointments"]
     }
   },
+  "@openmrs/esm-patient-notes-app": {
+    "stickyNoteConceptUuid": "209d9a6a-6800-4240-817e-7d1eedb263c4"
+  },
   "@openmrs/esm-patient-immunizations-app": {
     "Display conditions": {
       "privileges": ["Add Immunizations"]
