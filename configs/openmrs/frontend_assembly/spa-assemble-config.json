@@ -1,6 +1,7 @@
 {
   "frontendModules": {
-    "@mekomsolutions/esm-patient-medical-supply-orders-app": "0.1.1-pre.30"
+    "@mekomsolutions/esm-patient-medical-supply-orders-app": "0.1.1-pre.30",
+    "@mekomsolutions/esm-patient-billing-status-app": "1.0.1-pre.27"
   },
   "__comment": "Ozone HSC Overrides",
   "frontendModuleExcludes": [
