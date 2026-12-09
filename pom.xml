@@ -24,7 +24,7 @@
         <analyticsQueriesVersion>1.4.0-SNAPSHOT</analyticsQueriesVersion>
 
         <openmrsERPVersion>2.1.0</openmrsERPVersion>
-        <orderExpansionVersion>1.0.1-SNAPSHOT</orderExpansionVersion>
+        <orderExpansionVersion>1.0.1-fork-SNAPSHOT</orderExpansionVersion>
 
         <eipOdooOpenMRSVersion>2.1.1</eipOdooOpenMRSVersion>
         <eipOdooOpenMRSArtifactId>eip-odoo-openmrs</eipOdooOpenMRSArtifactId>
