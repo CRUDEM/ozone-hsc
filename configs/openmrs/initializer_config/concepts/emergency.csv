@@ -47,3 +47,6 @@ f099bb29-a6cf-49eb-9efb-8b1d06d6a7ed,,,Reasons for consultation (ER),Motifs de c
 f05641c9-e583-4f03-8a00-a722cca8a00f,,,Not up to date,Pas à jour,,,,,Misc,N/A,,,,,,,,,,,
 5890a04f-5327-4145-a8e5-24aed5e9b91e,,,Tetanus,Tétanos,,,,,Question,Coded,,Up to date;Not up to date,,,,,,,,,
 8c78ddb4-8e22-4c06-b48c-60ea8624d685,,,Other vaccines,Autres vaccins,,,,,Question ,Coded,,Up to date;Not up to date,,,,,,,,,
+b6b02232-2a9f-43c9-a66f-b13d4acc4a93,,,Date/Time,Date/Heure,Date/Time,Date/Heure,,,Misc,Datetime,,,,,,,,,,,
+7d15e31b-021f-9f99-50e6-50ace62f3962,,CIEL:164378,Action taken,Action posée,Action taken,Action posée,,,Misc,Text,,,,,,,,,,,
+0ab68a6e-4002-400b-8d3f-21c8cdd78dac,,,Emergency Set,Urgence set,Emergency,Urgence,,,ConvSet,N/A,,,Date/Heure;Action posée;Autres observations,,,,,,,,
