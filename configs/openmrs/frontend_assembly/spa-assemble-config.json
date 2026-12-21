@@ -9,6 +9,7 @@
     "@openmrs/esm-appointments-app",
     "@openmrs/esm-laboratory-app",
     "@openmrs/esm-patient-programs-app",
-    "@openmrs/esm-billing-app"
+    "@openmrs/esm-billing-app",
+    "@openmrs/esm-patient-procedures-app"
   ]
 }
